@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emre & Ceren — Dijital Altın</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="hero-kicker">Nikahımıza gelemeyenler için</p>
+    <h1 class="brand">Emre <span>&amp;</span> Ceren</h1>
+    <p class="hero-lead">Kalbinizle yanımızda olduğunuz için teşekkür ederiz. Dilediğiniz altını seçerek bize ulaştırabilirsiniz.</p>
+    <a class="hero-cta" href="#altinlar">Altın Seç</a>
+    <div class="hero-wash" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="altinlar" class="gold-section">
+      <h2>Altınınızı Seçin</h2>
+      <p class="section-lead">Gram, çeyrek, yarım veya tam — hangisi gönlünüzden geçerse.</p>
+
+      <div class="gold-grid" role="radiogroup" aria-label="Altın seçenekleri">
+        <button type="button" class="gold-option" data-gold="gram" role="radio" aria-checked="false">
+          <span class="coin coin-gram" aria-hidden="true">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="gGram" cx="35%" cy="30%" r="65%">
+                  <stop offset="0%" stop-color="#FFE9A8"/>
+                  <stop offset="45%" stop-color="#E8B84B"/>
+                  <stop offset="100%" stop-color="#B8860B"/>
+                </radialGradient>
+              </defs>
+              <circle cx="60" cy="60" r="52" fill="url(#gGram)" stroke="#8B6914" stroke-width="2"/>
+              <circle cx="60" cy="60" r="42" fill="none" stroke="#F5D76E" stroke-width="1.5" opacity=".7"/>
+              <text x="60" y="68" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="22" font-weight="600" fill="#5C4310">1g</text>
+            </svg>
+          </span>
+          <span class="gold-name">Gram</span>
+          <span class="gold-hint">1 gram altın</span>
+        </button>
+
+        <button type="button" class="gold-option" data-gold="ceyrek" role="radio" aria-checked="false">
+          <span class="coin coin-ceyrek" aria-hidden="true">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="gCeyrek" cx="35%" cy="30%" r="65%">
+                  <stop offset="0%" stop-color="#FFF0C2"/>
+                  <stop offset="40%" stop-color="#F0C14B"/>
+                  <stop offset="100%" stop-color="#C9A227"/>
+                </radialGradient>
+              </defs>
+              <circle cx="60" cy="60" r="54" fill="url(#gCeyrek)" stroke="#8B6914" stroke-width="2.5"/>
+              <circle cx="60" cy="60" r="44" fill="none" stroke="#FFF3C4" stroke-width="1.5" opacity=".8"/>
+              <path d="M60 28 L66 48 L88 48 L70 60 L76 80 L60 68 L44 80 L50 60 L32 48 L54 48 Z" fill="#8B6914" opacity=".35"/>
+              <text x="60" y="66" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="18" font-weight="600" fill="#5C4310">¼</text>
+            </svg>
+          </span>
+          <span class="gold-name">Çeyrek</span>
+          <span class="gold-hint">Çeyrek altın</span>
+        </button>
+
+        <button type="button" class="gold-option" data-gold="yarim" role="radio" aria-checked="false">
+          <span class="coin coin-yarim" aria-hidden="true">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="gYarim" cx="35%" cy="30%" r="65%">
+                  <stop offset="0%" stop-color="#FFEFC0"/>
+                  <stop offset="42%" stop-color="#E6B422"/>
+                  <stop offset="100%" stop-color="#A67C00"/>
+                </radialGradient>
+              </defs>
+              <circle cx="60" cy="60" r="56" fill="url(#gYarim)" stroke="#7A5C12" stroke-width="2.5"/>
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#F8E7A0" stroke-width="2" opacity=".75"/>
+              <text x="60" y="58" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="16" fill="#5C4310">½</text>
+              <text x="60" y="78" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" fill="#5C4310" opacity=".85">YARIM</text>
+            </svg>
+          </span>
+          <span class="gold-name">Yarım</span>
+          <span class="gold-hint">Yarım altın</span>
+        </button>
+
+        <button type="button" class="gold-option" data-gold="tam" role="radio" aria-checked="false">
+          <span class="coin coin-tam" aria-hidden="true">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="gTam" cx="32%" cy="28%" r="70%">
+                  <stop offset="0%" stop-color="#FFF6D6"/>
+                  <stop offset="38%" stop-color="#F5C518"/>
+                  <stop offset="100%" stop-color="#9A7209"/>
+                </radialGradient>
+              </defs>
+              <circle cx="60" cy="60" r="58" fill="url(#gTam)" stroke="#6B5210" stroke-width="3"/>
+              <circle cx="60" cy="60" r="48" fill="none" stroke="#FFE082" stroke-width="2" opacity=".85"/>
+              <circle cx="60" cy="60" r="38" fill="none" stroke="#8B6914" stroke-width="1" opacity=".4"/>
+              <text x="60" y="56" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="15" font-weight="600" fill="#5C4310">TAM</text>
+              <text x="60" y="76" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="12" fill="#5C4310" opacity=".8">ALTIN</text>
+            </svg>
+          </span>
+          <span class="gold-name">Tam</span>
+          <span class="gold-hint">Tam altın</span>
+        </button>
+      </div>
+
+      <div class="send-wrap">
+        <button type="button" id="sendBtn" class="send-btn" disabled>
+          Gönder
+        </button>
+        <p id="selectHint" class="select-hint">Önce bir altın seçin</p>
+      </div>
+    </section>
+
+    <section id="ibanPanel" class="iban-section" hidden>
+      <div class="iban-panel">
+        <h2>Teşekkür ederiz</h2>
+        <p class="iban-lead">
+          <span id="selectedGoldLabel">Altın</span> seçiminiz için teşekkürler.
+          Aşağıdaki IBAN’a gönderebilirsiniz.
+        </p>
+
+        <div class="iban-box">
+          <span class="iban-label">IBAN</span>
+          <p id="ibanNumber" class="iban-number">TR37 0006 2000 5370 0006 6544 80</p>
+          <button type="button" id="copyBtn" class="copy-btn">Kopyala</button>
+        </div>
+
+        <p class="iban-note">Açıklama kısmına isminizi yazabilirsiniz.</p>
+        <button type="button" id="againBtn" class="again-btn">Başka altın seç</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Sevgiyle · Emre &amp; Ceren</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
