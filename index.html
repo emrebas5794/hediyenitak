@@ -23,7 +23,8 @@
   <main>
     <section id="altinlar" class="gold-section">
       <h2>Altınınızı Seçin</h2>
-      <p class="section-lead">Gram, çeyrek, yarım veya tam — hangisi gönlünüzden geçerse.</p>
+      <p class="section-lead">Gram, çeyrek, yarım veya tam — güncel piyasa fiyatıyla.</p>
+      <p id="priceStatus" class="price-status" aria-live="polite">Fiyatlar yükleniyor…</p>
 
       <div class="gold-grid" role="radiogroup" aria-label="Altın seçenekleri">
         <button type="button" class="gold-option" data-gold="gram" role="radio" aria-checked="false">
@@ -42,6 +43,7 @@
             </svg>
           </span>
           <span class="gold-name">Gram</span>
+          <span class="gold-price" data-price="gram">—</span>
           <span class="gold-hint">1 gram altın</span>
         </button>
 
@@ -62,6 +64,7 @@
             </svg>
           </span>
           <span class="gold-name">Çeyrek</span>
+          <span class="gold-price" data-price="ceyrek">—</span>
           <span class="gold-hint">Çeyrek altın</span>
         </button>
 
@@ -82,6 +85,7 @@
             </svg>
           </span>
           <span class="gold-name">Yarım</span>
+          <span class="gold-price" data-price="yarim">—</span>
           <span class="gold-hint">Yarım altın</span>
         </button>
 
@@ -103,6 +107,7 @@
             </svg>
           </span>
           <span class="gold-name">Tam</span>
+          <span class="gold-price" data-price="tam">—</span>
           <span class="gold-hint">Tam altın</span>
         </button>
       </div>
@@ -122,6 +127,11 @@
           <span id="selectedGoldLabel">Altın</span> seçiminiz için teşekkürler.
           Aşağıdaki IBAN’a gönderebilirsiniz.
         </p>
+
+        <div id="transferAmount" class="transfer-amount" hidden>
+          <span class="transfer-label">Gönderilecek tutar</span>
+          <strong id="transferValue" class="transfer-value"></strong>
+        </div>
 
         <div class="iban-box">
           <span class="iban-label">IBAN</span>
